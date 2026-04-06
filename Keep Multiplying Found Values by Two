@@ -1,0 +1,10 @@
+class Solution:
+    def findFinalValue(self, nums, original):
+        # Convert to set for O(1) lookup
+        nums_set = set(nums)
+        
+        # Keep multiplying by 2 while value exists in nums
+        while original in nums_set:
+            original *= 2
+        
+        return original
